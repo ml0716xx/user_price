@@ -1,0 +1,5 @@
+{
+  "name": "动态电价展示",
+  "description": "Visualize and configure daily electricity prices with high-frequency interval data sync.",
+  "requestFramePermissions": []
+}
